@@ -57,13 +57,13 @@ mysql> \q
 
 
 # Change MySQL root password
-/usr/bin/mysqladmin -u root password 'abc123'
+/usr/bin/mysqladmin -u root password 'xxxxx'
 
 # Log into MySQL with new root password
 mysql -u root -p  # password = press enter
 
 # Set password for root user for specific host
-mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'abc123';
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED BY 'xxxxx';
 
 # Show users and their passwords after password changes
 mysql> SELECT User, Host FROM mysql.user WHERE User = 'root';
@@ -79,7 +79,7 @@ mysql> \q
 
 
 # Log into MySQL as root
-mysql -u root -p # password= abc123
+mysql -u root -p # password= xxxxx
 
 # Create a new database
 mysql> create database addressBook;
